@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘橙橙频道 · 配套资料包下载</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E8A87C',
+                        secondary: '#A8D8B9',
+                        accent: '#B4C7D4',
+                        surface: '#FFFBF7',
+                        muted: '#6B7280',
+                    },
+                    fontFamily: {
+                        serif: ['Noto Serif SC', 'serif'],
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Noto Sans SC', sans-serif; }
+        .glass-card { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 1px solid rgba(232, 168, 124, 0.2); }
+        .download-card { transition: transform 0.2s, box-shadow 0.2s; }
+        .download-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+    </style>
+</head>
+<body class="bg-surface text-gray-800 antialiased">
+    <nav class="fixed top-4 left-4 right-4 z-50 glass-card rounded-2xl shadow-lg">
+        <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+            <span class="font-serif font-bold text-xl text-primary">刘橙橙频道</span>
+            <div class="flex items-center gap-6">
+                <a href="index.html#about" class="text-sm text-muted hover:text-primary transition-colors">关于我</a>
+                <a href="index.html#articles" class="text-sm text-muted hover:text-primary transition-colors">文章</a>
+                <a href="index.html#courses" class="text-sm text-muted hover:text-primary transition-colors">课程</a>
+                <span class="text-sm text-primary font-medium">资料下载</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-16">
+        <div class="max-w-6xl mx-auto px-6">
+            
+            <!-- Hero -->
+            <section class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-1.5 rounded-full text-sm font-medium mb-6">
+                    <i data-lucide="download" class="w-4 h-4"></i>
+                    <span>配套资料包</span>
+                </div>
+                <h1 class="font-serif text-4xl md:text-5xl font-bold leading-tight mb-6 text-gray-900">
+                    15个实用表格<br>帮你管理整个人生
+                </h1>
+                <p class="text-lg text-muted max-w-2xl mx-auto">
+                    配合文章/课程使用，让知识真正落地。Markdown格式，可导入Notion、Obsidian、飞书等工具。
+                </p>
+            </section>
+
+            <!-- 快速导航 -->
+            <section class="mb-12">
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="#planning" class="px-4 py-2 bg-primary/10 rounded-full text-sm text-primary hover:bg-primary/20 transition-colors">目标规划</a>
+                    <a href="#habits" class="px-4 py-2 bg-secondary/20 rounded-full text-sm text-secondary hover:bg-secondary/30 transition-colors">习惯养成</a>
+                    <a href="#time" class="px-4 py-2 bg-accent/20 rounded-full text-sm text-accent hover:bg-accent/30 transition-colors">时间管理</a>
+                    <a href="#growth" class="px-4 py-2 bg-primary/10 rounded-full text-sm text-primary hover:bg-primary/20 transition-colors">个人成长</a>
+                    <a href="#wealth" class="px-4 py-2 bg-secondary/20 rounded-full text-sm text-secondary hover:bg-secondary/30 transition-colors">财富思维</a>
+                </div>
+            </section>
+
+            <!-- 目标规划 -->
+            <section id="planning" class="mb-16">
+                <h2 class="font-serif text-2xl font-bold mb-6 flex items-center gap-2">
+                    <i data-lucide="target" class="w-6 h-6 text-primary"></i>
+                    目标规划
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="calendar" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">年度目标分解模板</h3>
+                                <p class="text-sm text-muted mb-3">3个核心目标 → 季度分解 → 月度检查</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#12</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="layout-dashboard" class="w-6 h-6 text-secondary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">人生仪表盘空白模板</h3>
+                                <p class="text-sm text-muted mb-3">5个维度追踪：职业/财务/健康/关系/成长</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#16</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-secondary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clipboard-check" class="w-6 h-6 text-accent"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">人生系统检查清单</h3>
+                                <p class="text-sm text-muted mb-3">5个维度健康检查，找出人生短板</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-accent/10 text-accent px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#11</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-accent"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="calendar-check" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">周计划模板</h3>
+                                <p class="text-sm text-muted mb-3">本周3件事 + 每日安排 + 周末复盘</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">通用</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 习惯养成 -->
+            <section id="habits" class="mb-16">
+                <h2 class="font-serif text-2xl font-bold mb-6 flex items-center gap-2">
+                    <i data-lucide="repeat" class="w-6 h-6 text-secondary"></i>
+                    习惯养成
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer border-2 border-secondary/30">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="flame" class="w-6 h-6 text-secondary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-1">
+                                    <h3 class="font-semibold text-lg">21天习惯打卡表</h3>
+                                    <span class="text-xs bg-secondary text-white px-2 py-0.5 rounded">热门</span>
+                                </div>
+                                <p class="text-sm text-muted mb-3">触发器 + 打卡 + 感受 + 庆祝奖励</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#10</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-secondary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="sun" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">早起打卡表</h3>
+                                <p class="text-sm text-muted mb-3">时间交换表 + 早睡早起追踪</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#07</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="link" class="w-6 h-6 text-accent"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">习惯触发器设计表</h3>
+                                <p class="text-sm text-muted mb-3">为每个习惯设计"触发器"</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-accent/10 text-accent px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#10</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-accent"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 时间管理 -->
+            <section id="time" class="mb-16">
+                <h2 class="font-serif text-2xl font-bold mb-6 flex items-center gap-2">
+                    <i data-lucide="clock" class="w-6 h-6 text-accent"></i>
+                    时间管理
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="grid-3x3" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">时间块管理表</h3>
+                                <p class="text-sm text-muted mb-3">深度工作块 + 创作块 + 运营块</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#01</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="zap" class="w-6 h-6 text-secondary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">能量审计清单</h3>
+                                <p class="text-sm text-muted mb-3">耗能行为 vs 充能行为</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#02</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-secondary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="layers" class="w-6 h-6 text-accent"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">碎片时间记录表</h3>
+                                <p class="text-sm text-muted mb-3">通勤/排队/等候时间利用</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-accent/10 text-accent px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#06</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-accent"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 个人成长 -->
+            <section id="growth" class="mb-16">
+                <h2 class="font-serif text-2xl font-bold mb-6 flex items-center gap-2">
+                    <i data-lucide="trending-up" class="w-6 h-6 text-primary"></i>
+                    个人成长
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer border-2 border-primary/30">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="book-open" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-1">
+                                    <h3 class="font-semibold text-lg">高质量读书笔记模板</h3>
+                                    <span class="text-xs bg-primary text-white px-2 py-0.5 rounded">推荐</span>
+                                </div>
+                                <p class="text-sm text-muted mb-3">核心观点 + 金句 + 行动清单</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#14</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer border-2 border-secondary/30">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="heart-pulse" class="w-6 h-6 text-secondary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-1">
+                                    <h3 class="font-semibold text-lg">焦虑分析表</h3>
+                                    <span class="text-xs bg-secondary text-white px-2 py-0.5 rounded">即时可用</span>
+                                </div>
+                                <p class="text-sm text-muted mb-3">能控制/不能控制分类法</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#13</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-secondary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="message-circle" class="w-6 h-6 text-accent"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">每日复盘模板</h3>
+                                <p class="text-sm text-muted mb-3">3问复盘法：做对/做错/改进</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-accent/10 text-accent px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">通用</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-accent"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 财富思维 -->
+            <section id="wealth" class="mb-16">
+                <h2 class="font-serif text-2xl font-bold mb-6 flex items-center gap-2">
+                    <i data-lucide="coins" class="w-6 h-6 text-secondary"></i>
+                    财富思维
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="egg" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">五种鹅规划表</h3>
+                                <p class="text-sm text-muted mb-3">可复利产品设计：书/课程/专利/产品/IP</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#08</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="download-card glass-card rounded-2xl p-6 cursor-pointer">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="rocket" class="w-6 h-6 text-secondary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-lg mb-1">副业MVP清单</h3>
+                                <p class="text-sm text-muted mb-3">第一个变现闭环设计</p>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded">MD</span>
+                                    <span class="text-xs bg-gray-100 text-muted px-2 py-1 rounded">配套文章#09</span>
+                                </div>
+                            </div>
+                            <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                                <i data-lucide="download" class="w-5 h-5 text-secondary"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section class="bg-gradient-to-br from-primary/20 via-secondary/20 to-accent/20 rounded-3xl p-8 md:p-12 text-center">
+                <h2 class="font-serif text-3xl font-bold mb-4">获取完整资料包</h2>
+                <p class="text-muted max-w-xl mx-auto mb-6">
+                    15个表格可直接下载使用，让知识真正落地
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <button class="px-8 py-3 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition-colors">
+                        立即下载
+                    </button>
+                    <button class="px-8 py-3 bg-white text-gray-700 rounded-full font-medium hover:bg-gray-50 transition-colors">
+                        课程学员入口
+                    </button>
+                </div>
+                <p class="text-sm text-muted mt-6">
+                    💡 课程学员可获得：定制版本 + Notion模板
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-200 py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center text-muted text-sm">
+            <p>© 2026 刘橙橙频道 | 橙长公众号</p>
+            <p class="mt-2">让知识真正落地 🍊</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘橙橙 | 个人主页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'milk-tea': '#D4A574',
+                        'mint': '#A8D8B9',
+                        'misty-blue': '#B4C7D4',
+                        'oat': '#E8DDD4',
+                        'orange-grow': '#E8A87C',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #FAFAFA;
+        }
+        .font-serif-cn {
+            font-family: 'Noto Serif SC', serif;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #D4A574 0%, #E8A87C 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-4 right-4 bg-white/90 backdrop-blur-md rounded-full shadow-sm z-50">
+        <div class="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
+            <a href="#" class="font-serif-cn font-semibold text-xl text-milk-tea">刘橙橙</a>
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="#about" class="hover:text-milk-tea transition-colors cursor-pointer">关于我</a>
+                <a href="#articles" class="hover:text-milk-tea transition-colors cursor-pointer">文章</a>
+                <a href="#videos" class="hover:text-milk-tea transition-colors cursor-pointer">视频</a>
+                <a href="#courses" class="hover:text-milk-tea transition-colors cursor-pointer">课程</a>
+                <a href="#products" class="hover:text-milk-tea transition-colors cursor-pointer">文创</a>
+                <a href="#contact" class="bg-orange-grow text-white px-4 py-2 rounded-full hover:bg-milk-tea transition-colors cursor-pointer">联系我</a>
+            </div>
+            <button class="md:hidden text-milk-tea cursor-pointer" onclick="toggleMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white/95 backdrop-blur-md rounded-b-2xl px-6 py-4">
+            <div class="flex flex-col gap-4 text-sm">
+                <a href="#about" class="hover:text-milk-tea transition-colors cursor-pointer py-2">关于我</a>
+                <a href="#articles" class="hover:text-milk-tea transition-colors cursor-pointer py-2">文章</a>
+                <a href="#videos" class="hover:text-milk-tea transition-colors cursor-pointer py-2">视频</a>
+                <a href="#courses" class="hover:text-milk-tea transition-colors cursor-pointer py-2">课程</a>
+                <a href="#products" class="hover:text-milk-tea transition-colors cursor-pointer py-2">文创</a>
+                <a href="#contact" class="bg-orange-grow text-white px-4 py-2 rounded-full text-center hover:bg-milk-tea transition-colors cursor-pointer">联系我</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="w-32 h-32 mx-auto mb-8 rounded-full bg-gradient-to-br from-milk-tea to-orange-grow flex items-center justify-center text-white text-5xl font-serif-cn shadow-lg">
+                橙
+            </div>
+            <h1 class="font-serif-cn text-4xl md:text-5xl font-bold mb-4">
+                你好，我是<span class="gradient-text">刘橙橙</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-500 mb-8 max-w-2xl mx-auto leading-relaxed">
+                自媒体内容创作者 · 知识分享者<br>
+                帮你打造火箭人生体系，实现<strong>时间自由、地点自由、财富自由</strong>
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#courses" class="bg-orange-grow text-white px-8 py-3 rounded-full hover:bg-milk-tea transition-colors cursor-pointer font-medium">
+                    开始学习
+                </a>
+                <a href="#articles" class="border-2 border-milk-tea text-milk-tea px-8 py-3 rounded-full hover:bg-milk-tea hover:text-white transition-all cursor-pointer font-medium">
+                    阅读文章
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-12 bg-white/50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4">
+                    <div class="text-3xl font-bold text-milk-tea mb-1">50+</div>
+                    <div class="text-sm text-slate-500">原创文章</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl font-bold text-milk-tea mb-1">100+</div>
+                    <div class="text-sm text-slate-500">视频内容</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl font-bold text-milk-tea mb-1">1000+</div>
+                    <div class="text-sm text-slate-500">学员受益</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl font-bold text-milk-tea mb-1">3年</div>
+                    <div class="text-sm text-slate-500">持续输出</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="py-20 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-serif-cn text-3xl font-bold mb-4">精选文章</h2>
+                <p class="text-slate-500">深度思考，系统成长</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Article Card -->
+                <a href="#" class="bg-white rounded-2xl p-6 card-hover cursor-pointer group">
+                    <div class="w-12 h-12 bg-mint/30 rounded-xl flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-mint" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2 group-hover:text-milk-tea transition-colors">火箭人生体系</h3>
+                    <p class="text-sm text-slate-500 mb-3">目标管理、时间系统、能量管理三大核心模块</p>
+                    <span class="text-xs text-milk-tea">公众号 · 深度长文</span>
+                </a>
+                <a href="#" class="bg-white rounded-2xl p-6 card-hover cursor-pointer group">
+                    <div class="w-12 h-12 bg-misty-blue/30 rounded-xl flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-misty-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2 group-hover:text-milk-tea transition-colors">财富思维升级</h3>
+                    <p class="text-sm text-slate-500 mb-3">三种收入模式，1000铁粉理论</p>
+                    <span class="text-xs text-milk-tea">公众号 · 财富系列</span>
+                </a>
+                <a href="#" class="bg-white rounded-2xl p-6 card-hover cursor-pointer group">
+                    <div class="w-12 h-12 bg-orange-grow/30 rounded-xl flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2 group-hover:text-milk-tea transition-colors">心流与多巴胺</h3>
+                    <p class="text-sm text-slate-500 mb-3">摆脱纠结，找到内心笃定</p>
+                    <span class="text-xs text-milk-tea">公众号 · 心态管理</span>
+                </a>
+            </div>
+            <div class="text-center mt-8">
+                <a href="#" class="text-milk-tea hover:text-orange-grow transition-colors cursor-pointer text-sm">
+                    查看更多文章 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="py-20 px-4 bg-white/50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-serif-cn text-3xl font-bold mb-4">视频内容</h2>
+                <p class="text-slate-500">口播分享，轻松学习</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="#" class="bg-white rounded-2xl overflow-hidden card-hover cursor-pointer group">
+                    <div class="aspect-video bg-gradient-to-br from-milk-tea to-oat flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white/80" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-medium group-hover:text-milk-tea transition-colors">B站 · 橙长频道</h3>
+                        <p class="text-sm text-slate-500 mt-1">深度讲解系列视频</p>
+                    </div>
+                </a>
+                <a href="#" class="bg-white rounded-2xl overflow-hidden card-hover cursor-pointer group">
+                    <div class="aspect-video bg-gradient-to-br from-mint to-misty-blue flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white/80" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-medium group-hover:text-milk-tea transition-colors">视频号 · 刘橙橙</h3>
+                        <p class="text-sm text-slate-500 mt-1">真实口播，日常分享</p>
+                    </div>
+                </a>
+                <a href="#" class="bg-white rounded-2xl overflow-hidden card-hover cursor-pointer group">
+                    <div class="aspect-video bg-gradient-to-br from-orange-grow to-milk-tea flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white/80" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-medium group-hover:text-milk-tea transition-colors">抖音 · 刘橙橙</h3>
+                        <p class="text-sm text-slate-500 mt-1">短视频干货分享</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-20 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-serif-cn text-3xl font-bold mb-4">课程体系</h2>
+                <p class="text-slate-500">从看清路径到持续成长</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 人生全景图 -->
+                <div class="bg-white rounded-2xl p-6 card-hover border-2 border-oat">
+                    <div class="text-sm text-slate-500 font-medium mb-3">体验课</div>
+                    <h3 class="font-serif-cn text-xl font-bold mb-2">人生全景图</h3>
+                    <p class="text-2xl font-bold text-slate-600 mb-4">¥9.9</p>
+                    <ul class="text-sm text-slate-500 space-y-2 mb-6">
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            三大终极自由
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            四级自由路径
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            自由体检表
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full bg-oat/50 text-slate-600 text-center py-2 rounded-full hover:bg-oat transition-all cursor-pointer font-medium text-sm">
+                        体验一下
+                    </a>
+                </div>
+                <!-- 五天重塑人生课 -->
+                <div class="bg-white rounded-2xl p-6 card-hover border-2 border-orange-grow relative">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-orange-grow text-white text-xs px-3 py-1 rounded-full">
+                        核心课
+                    </div>
+                    <div class="text-sm text-orange-grow font-medium mb-3">录播课 · 5节</div>
+                    <h3 class="font-serif-cn text-xl font-bold mb-2">五天重塑人生课</h3>
+                    <p class="text-2xl font-bold text-orange-grow mb-4">¥99</p>
+                    <ul class="text-sm text-slate-500 space-y-2 mb-6">
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            5节录播（60-90分钟）
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            9个配套工具
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            90天行动计划
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full bg-orange-grow text-white text-center py-2 rounded-full hover:bg-milk-tea transition-colors cursor-pointer font-medium text-sm">
+                        立即报名
+                    </a>
+                </div>
+                <!-- 90天行动跟练 -->
+                <div class="bg-white rounded-2xl p-6 card-hover border-2 border-orange-grow">
+                    <div class="text-sm text-orange-grow font-medium mb-3">实战跟踪</div>
+                    <h3 class="font-serif-cn text-xl font-bold mb-2">90天行动跟练</h3>
+                    <p class="text-2xl font-bold text-orange-grow mb-4">¥199</p>
+                    <ul class="text-sm text-slate-500 space-y-2 mb-6">
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            13周视频指导
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            每一步都记录
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-grow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            定期复盘课
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full bg-orange-grow text-white text-center py-2 rounded-full hover:bg-milk-tea transition-colors cursor-pointer font-medium text-sm">
+                        开始跟练
+                    </a>
+                </div>
+                <!-- 财富读书会 -->
+                <div class="bg-white rounded-2xl p-6 card-hover border-2 border-oat">
+                    <div class="text-sm text-slate-500 font-medium mb-3">年度会员</div>
+                    <h3 class="font-serif-cn text-xl font-bold mb-2">财富读书会</h3>
+                    <p class="text-2xl font-bold text-slate-600 mb-4">¥199<span class="text-sm font-normal text-slate-400">/年</span></p>
+                    <ul class="text-sm text-slate-500 space-y-2 mb-6">
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            每周一本财富书
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            音频解读
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            持续成长
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full bg-oat/50 text-slate-600 text-center py-2 rounded-full hover:bg-oat transition-all cursor-pointer font-medium text-sm">
+                        加入读书会
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 px-4 bg-oat/30">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-serif-cn text-3xl font-bold mb-4">效率工具</h2>
+                <p class="text-slate-500">实用工具，即刻使用</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- 效率表格 -->
+                <a href="downloads.html" class="block bg-white rounded-2xl p-6 card-hover cursor-pointer border-2 border-mint">
+                    <div class="w-14 h-14 bg-gradient-to-br from-mint to-misty-blue rounded-xl flex items-center justify-center text-2xl mb-4">
+                        📊
+                    </div>
+                    <div class="inline-block bg-mint/20 text-mint text-xs px-2 py-1 rounded-full mb-2">免费领取</div>
+                    <h3 class="font-serif-cn text-lg font-bold mb-2">效率表格</h3>
+                    <p class="text-sm text-slate-500">15个实用表格<br>目标·习惯·时间·成长·财富</p>
+                </a>
+                <!-- 人生说明书 -->
+                <div class="bg-white rounded-2xl p-6 card-hover cursor-pointer border-2 border-milk-tea">
+                    <div class="w-14 h-14 bg-gradient-to-br from-milk-tea to-oat rounded-xl flex items-center justify-center text-2xl mb-4">
+                        📖
+                    </div>
+                    <div class="inline-block bg-oat text-slate-500 text-xs px-2 py-1 rounded-full mb-2">敬请期待</div>
+                    <h3 class="font-serif-cn text-lg font-bold mb-2 text-slate-400">人生说明书</h3>
+                    <p class="text-sm text-slate-400">完整的人生操作系统指南</p>
+                </div>
+                <!-- 效率手册 -->
+                <div class="bg-white rounded-2xl p-6 card-hover cursor-pointer border-2 border-oat">
+                    <div class="w-14 h-14 bg-gradient-to-br from-oat to-milk-tea/50 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        📒
+                    </div>
+                    <div class="inline-block bg-oat text-slate-500 text-xs px-2 py-1 rounded-full mb-2">敬请期待</div>
+                    <h3 class="font-serif-cn text-lg font-bold mb-2 text-slate-400">效率手册</h3>
+                    <p class="text-sm text-slate-400">年度计划手册<br>每天对齐目标</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="font-serif-cn text-3xl font-bold mb-4">联系我</h2>
+            <p class="text-slate-500 mb-8">有任何问题或合作意向，欢迎联系</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#" class="flex items-center gap-2 bg-white px-6 py-3 rounded-full card-hover cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.269-.03-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/>
+                    </svg>
+                    <span>微信</span>
+                </a>
+                <a href="#" class="flex items-center gap-2 bg-white px-6 py-3 rounded-full card-hover cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                    </svg>
+                    <span>邮箱</span>
+                </a>
+                <a href="#" class="flex items-center gap-2 bg-white px-6 py-3 rounded-full card-hover cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                    <span>小红书</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 border-t border-oat">
+        <div class="max-w-5xl mx-auto text-center text-sm text-slate-400">
+            <p>© 2026 刘橙橙. All rights reserved.</p>
+            <p class="mt-2">专注于个人成长与知识分享 🍊</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+        
+        // Close menu when clicking on links
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
